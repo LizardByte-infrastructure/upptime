@@ -12,7 +12,7 @@
     "uptimeYear": "100.00%",
     "time": 330,
     "timeDay": 322,
-    "timeWeek": 276,
+    "timeWeek": 267,
     "timeMonth": 352,
     "timeYear": 330,
     "dailyMinutesDown": {}
@@ -30,9 +30,9 @@
     "uptimeYear": "99.80%",
     "time": 673,
     "timeDay": 729,
-    "timeWeek": 555,
-    "timeMonth": 630,
-    "timeYear": 672,
+    "timeWeek": 502,
+    "timeMonth": 615,
+    "timeYear": 671,
     "dailyMinutesDown": {
       "2026-03-16": 64,
       "2026-06-27": 181,
@@ -57,9 +57,9 @@
     "uptimeYear": "99.99%",
     "time": 382,
     "timeDay": 231,
-    "timeWeek": 183,
-    "timeMonth": 186,
-    "timeYear": 344,
+    "timeWeek": 175,
+    "timeMonth": 185,
+    "timeYear": 343,
     "dailyMinutesDown": {
       "2025-12-24": 33
     }
@@ -69,17 +69,17 @@
     "url": "$DISCORD_BOT_URL/status",
     "icon": "https://cdn.prod.website-files.com/6257adef93867e50d84d30e2/6266bc493fb42d4e27bb8393_847541504914fd33810e70a0ea73177e.ico",
     "slug": "discord-bot",
-    "status": "up",
-    "uptime": "81.34%",
-    "uptimeDay": "100.00%",
+    "status": "degraded",
+    "uptime": "81.36%",
+    "uptimeDay": "99.98%",
     "uptimeWeek": "100.00%",
     "uptimeMonth": "100.00%",
-    "uptimeYear": "78.54%",
-    "time": 4370,
-    "timeDay": 480,
-    "timeWeek": 414,
-    "timeMonth": 738,
-    "timeYear": 4219,
+    "uptimeYear": "78.72%",
+    "time": 4365,
+    "timeDay": 442,
+    "timeWeek": 392,
+    "timeMonth": 714,
+    "timeYear": 4210,
     "dailyMinutesDown": {
       "2026-02-15": 435,
       "2026-02-14": 1440,
@@ -155,7 +155,6 @@
       "2025-12-06": 1440,
       "2025-12-05": 1440,
       "2025-12-04": 1440,
-      "2025-12-03": 1440,
       "2026-02-16": 805,
       "2026-02-20": 89,
       "2026-02-27": 44,
@@ -174,7 +173,8 @@
       "2026-08-10": 936,
       "2026-08-09": 1086,
       "2026-08-22": 408,
-      "2026-08-31": 468
+      "2026-08-31": 468,
+      "2026-12-03": 0
     }
   },
   {
@@ -190,8 +190,8 @@
     "uptimeYear": "99.99%",
     "time": 342,
     "timeDay": 283,
-    "timeWeek": 240,
-    "timeMonth": 292,
+    "timeWeek": 234,
+    "timeMonth": 290,
     "timeYear": 336,
     "dailyMinutesDown": {
       "2025-12-05": 30,
@@ -211,8 +211,8 @@
     "uptimeYear": "100.00%",
     "time": 128,
     "timeDay": 204,
-    "timeWeek": 154,
-    "timeMonth": 177,
+    "timeWeek": 143,
+    "timeMonth": 176,
     "timeYear": 138,
     "dailyMinutesDown": {}
   },
@@ -229,8 +229,8 @@
     "uptimeYear": "100.00%",
     "time": 144,
     "timeDay": 194,
-    "timeWeek": 123,
-    "timeMonth": 126,
+    "timeWeek": 124,
+    "timeMonth": 127,
     "timeYear": 144,
     "dailyMinutesDown": {}
   },
@@ -247,8 +247,8 @@
     "uptimeYear": "100.00%",
     "time": 174,
     "timeDay": 239,
-    "timeWeek": 175,
-    "timeMonth": 191,
+    "timeWeek": 166,
+    "timeMonth": 190,
     "timeYear": 174,
     "dailyMinutesDown": {}
   },
@@ -265,8 +265,8 @@
     "uptimeYear": "100.00%",
     "time": 299,
     "timeDay": 556,
-    "timeWeek": 267,
-    "timeMonth": 262,
+    "timeWeek": 262,
+    "timeMonth": 260,
     "timeYear": 299,
     "dailyMinutesDown": {}
   },
@@ -283,8 +283,8 @@
     "uptimeYear": "99.90%",
     "time": 198,
     "timeDay": 308,
-    "timeWeek": 201,
-    "timeMonth": 181,
+    "timeWeek": 209,
+    "timeMonth": 183,
     "timeYear": 198,
     "dailyMinutesDown": {
       "2026-08-20": 37,
@@ -304,8 +304,8 @@
     "uptimeYear": "100.00%",
     "time": 95,
     "timeDay": 180,
-    "timeWeek": 174,
-    "timeMonth": 184,
+    "timeWeek": 170,
+    "timeMonth": 183,
     "timeYear": 152,
     "dailyMinutesDown": {}
   },
@@ -322,8 +322,8 @@
     "uptimeYear": "99.99%",
     "time": 124,
     "timeDay": 401,
-    "timeWeek": 190,
-    "timeMonth": 184,
+    "timeWeek": 179,
+    "timeMonth": 182,
     "timeYear": 134,
     "dailyMinutesDown": {
       "2025-12-24": 33
@@ -342,8 +342,8 @@
     "uptimeYear": "100.00%",
     "time": 68,
     "timeDay": 120,
-    "timeWeek": 82,
-    "timeMonth": 105,
+    "timeWeek": 75,
+    "timeMonth": 103,
     "timeYear": 73,
     "dailyMinutesDown": {}
   }
