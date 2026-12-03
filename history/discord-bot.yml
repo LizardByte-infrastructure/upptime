@@ -1,7 +1,7 @@
 url: $DISCORD_BOT_URL/status
-status: up
+status: degraded
 code: 200
-responseTime: 480
-lastUpdated: 2026-12-02T18:00:48.574Z
+responseTime: 403
+lastUpdated: 2026-12-03T11:25:12.175Z
 startTime: 2024-12-14T23:30:37.836Z
 generator: Upptime <https://github.com/upptime/upptime>
